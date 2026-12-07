@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="190dp"
+    android:orientation="vertical"
+    android:gravity="bottom|start"
+    android:padding="20dp"
+    android:background="#DBEAFE">
+
+    <ImageView
+        android:layout_width="65dp"
+        android:layout_height="65dp"
+        android:src="@drawable/ic_database_logo"
+        android:contentDescription="Logotipo"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="PRUEBA MYSQL"
+        android:textSize="23sp"
+        android:textStyle="bold"
+        android:textColor="#1E3A8A"
+        android:layout_marginTop="10dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="GESTIÓN DE DATOS"
+        android:textSize="13sp"
+        android:textColor="#1E40AF"/>
+
+</LinearLayout>

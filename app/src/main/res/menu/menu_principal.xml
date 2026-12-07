@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_general"
+        android:title="General">
+
+        <menu>
+
+            <item
+                android:id="@+id/nav_inicio"
+                android:title="Inicio"
+                android:icon="@drawable/ic_home"/>
+
+            <item
+                android:id="@+id/nav_clientes"
+                android:title="Clientes"
+                android:icon="@drawable/ic_group"/>
+
+            <item
+                android:id="@+id/nav_servicios"
+                android:title="Servicios"
+                android:icon="@drawable/ic_services"/>
+
+        </menu>
+
+    </item>
+
+</menu>

@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">PruebaMySQL</string>
+
+    <string name="logo_app">Logotipo de la aplicación</string>
+    <string name="titulo_login">PRUEBA MYSQL</string>
+    <string name="usuario">Usuario</string>
+    <string name="password">Password</string>
+    <string name="iniciar_sesion">INICIAR SESIÓN</string>
+    <string name="pantalla_inicio">Pantalla de inicio</string>
+
+    <string name="drawer_open">Abrir menú</string>
+    <string name="drawer_close">Cerrar menú</string>
+
+
+</resources>
